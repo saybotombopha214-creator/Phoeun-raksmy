@@ -1,0 +1,525 @@
+﻿
+                <html xmlns:o='urn:schemas-microsoft-com:office:office' 
+                      xmlns:w='urn:schemas-microsoft-com:office:word' 
+                      xmlns='http://www.w3.org/TR/REC-html40'>
+                <head>
+                <title>ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍ឃុំ-សង្កាត់ ខេត្តកំពង់ឆ្នាំង</title>
+                <meta charset="utf-8">
+                <style>
+                    @import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;700&display=swap');
+                    body {
+                        font-family: 'Kantumruy Pro', 'Khmer OS Battambang', 'Segoe UI', Arial, sans-serif;
+                        line-height: 1.6;
+                        color: #333333;
+                        padding: 20px;
+                    }
+                    h1, h2, h3 {
+                        color: #1E3A8A;
+                        font-family: 'Khmer OS Muol Light', 'Moul', 'Segoe UI', sans-serif;
+                        margin-top: 18pt;
+                        margin-bottom: 8pt;
+                    }
+                    h1 {
+                        font-size: 20pt;
+                        text-align: center;
+                        border-bottom: 2px double #D97706;
+                        padding-bottom: 12px;
+                        margin-bottom: 24pt;
+                    }
+                    h2 {
+                        font-size: 14pt;
+                        color: #1E3A8A;
+                        border-bottom: 1px solid #D97706;
+                        padding-bottom: 4px;
+                        margin-top: 24pt;
+                    }
+                    h3 {
+                        font-size: 12pt;
+                        color: #1E3A8A;
+                        margin-top: 14pt;
+                    }
+                    p {
+                        font-size: 11pt;
+                        margin-bottom: 10pt;
+                        text-align: justify;
+                        line-height: 1.6;
+                    }
+                    table {
+                        width: 100%;
+                        border-collapse: collapse;
+                        margin: 16pt 0;
+                    }
+                    th, td {
+                        border: 1px solid #CBD5E1;
+                        padding: 8pt;
+                        font-size: 10pt;
+                    }
+                    th {
+                        background-color: #F1F5F9;
+                        color: #1E3A8A;
+                        font-weight: bold;
+                        text-align: left;
+                    }
+                    ul {
+                        margin-bottom: 10pt;
+                        padding-left: 20pt;
+                    }
+                    li {
+                        font-size: 10.5pt;
+                        margin-bottom: 4pt;
+                    }
+                    .quote-box {
+                        background-color: #F8FAFC;
+                        border-left: 4px solid #D97706;
+                        padding: 12pt;
+                        margin: 14pt 0;
+                        font-style: italic;
+                    }
+                    .badge {
+                        background-color: #FEF3C7;
+                        color: #D97706;
+                        padding: 2pt 6pt;
+                        border-radius: 4px;
+                        font-size: 9pt;
+                        font-weight: bold;
+                    }
+                    .page-break {
+                        page-break-before: always;
+                    }
+                </style>
+                </head>
+                <body>
+            
+                    
+                    <!-- ==========================================
+                         PAGE 1: COVER PAGE
+                         ========================================== -->
+                    <div id="sec-cover" class="mb-16 border-b pb-12">
+                        <!-- Header Logos and Emblems (Decorative CSS) -->
+                        <div class="text-center space-y-2 mb-8">
+                            <h2 class="khmer-moul text-sm sm:text-base text-slate-800 tracking-wider">ព្រះរាជាណាចក្រកម្ពុជា</h2>
+                            <h2 class="khmer-moul text-xs sm:text-sm text-slate-800 tracking-wide">ជាតិ សាសនា ព្រះមហាក្សត្រ</h2>
+                            <div class="flex justify-center items-center gap-1.5 py-1">
+                                <span class="w-1.5 h-1.5 rounded-full bg-cambodia-gold"></span>
+                                <span class="w-10 h-[2px] bg-cambodia-gold"></span>
+                                <span class="w-1.5 h-1.5 rounded-full bg-cambodia-gold"></span>
+                            </div>
+                        </div>
+
+                        <!-- Main Title with Khmer Decorative Frame -->
+                        <div class="text-center py-10 my-6 bg-slate-50 rounded-2xl border-2 border-double border-slate-200 px-4 relative overflow-hidden">
+                            <!-- Background Stock Image representing Cambodia Pottery/Countryside Landscape -->
+                            <div class="absolute inset-0 opacity-10 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&amp;fit=crop&amp;q=80&amp;w=1000');"></div>
+                            
+                            <div class="relative z-10 space-y-4">
+                                <h1 class="khmer-moul text-lg sm:text-2xl text-cambodia-royal leading-relaxed px-2">ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍ឃុំ-សង្កាត់<br>២០២៦ - ២០៣០</h1>
+                                <p class="text-cambodia-gold text-lg font-bold uppercase tracking-wider">Province of Kampong Chhnang</p>
+                                <div class="w-24 h-1 bg-cambodia-gold mx-auto rounded-full"></div>
+                                <p class="text-xs text-slate-500 font-semibold italic">ផ្អែកលើការវិភាគទិន្នន័យប្រជាសាស្ត្រ និងសេដ្ឋកិច្ចសង្គម</p>
+                            </div>
+                        </div>
+
+                        <!-- Meta Info Column -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs text-slate-600 mt-10 pt-6 border-t">
+                            <div class="space-y-1">
+                                <p><strong class="text-slate-800">រៀបចំដោយ៖</strong> ក្រុមការងារផែនការ និងគាំទ្រឃុំសង្កាត់ ខេត្តកំពង់ឆ្នាំង</p>
+                                <p><strong class="text-slate-800">សហការជាមួយ៖</strong> មន្ទីរផែនការខេត្ត និងការិយាល័យរៀបចំដែនដី</p>
+                            </div>
+                            <div class="space-y-1 sm:text-right">
+                                <p><strong class="text-slate-800">ឯកសារវិភាគយោង៖</strong> ProvTableByDistrict_K_4_2022.xlsx</p>
+                                <p><strong class="text-slate-800">កាលបរិច្ឆេទបោះពុម្ភ៖</strong> ខែកក្កដា ឆ្នាំ២០២៦</p>
+                            </div>
+                        </div>
+
+                        <!-- PREFACE SECTION -->
+                        <div class="mt-12 space-y-4">
+                            <h2 class="khmer-moul text-base text-cambodia-royal border-b-2 border-cambodia-gold pb-2 mb-4 flex items-center gap-2">
+                                <i class="fa-solid fa-feather-pointed text-cambodia-gold"></i>
+                                អារម្ភកថា
+                            </h2>
+                            <p class="text-sm leading-relaxed text-slate-700 text-justify">
+                                ផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍ឃុំ-សង្កាត់ គឺជាឧបករណ៍ដ៏មានសារៈសំខាន់បំផុត ក្នុងការដឹកនាំតម្រង់ទិសការអភិវឌ្ឍមូលដ្ឋាន ស្របតាមគោលនយោបាយកែទម្រង់វិមជ្ឈការ និងវិសហមជ្ឈការរបស់រាជរដ្ឋាភិបាលកម្ពុជា។ សម្រាប់ខេត្តកំពង់ឆ្នាំង ដែលជាខេត្តមានសក្តានុពលខ្ពស់ផ្នែកវិស័យកសិកម្ម ជលផល និងសិប្បកម្មក្អមឆ្នាំងប្រពៃណី ការរៀបចំផែនការអភិវឌ្ឍន៍រយៈពេលប្រាំឆ្នាំ (២០២៦-២០៣០) នេះ តម្រូវឱ្យមានការវិភាគស៊ីជម្រៅលើទិន្នន័យជាក់ស្តែង។
+                            </p>
+                            <p class="text-sm leading-relaxed text-slate-700 text-justify">
+                                តាមរយៈការវិភាគទិន្នន័យចុងក្រោយដែលដកស្រង់ចេញពីឯកសារ <span class="font-mono text-xs bg-slate-100 px-1 py-0.5 rounded text-cambodia-royal">ProvTableByDistrict_K_4_2022.xlsx</span> យើងសង្កេតឃើញនូវការរីកចម្រើនគួរឱ្យកត់សម្គាល់ ប៉ុន្តែក៏បង្ហាញនូវគម្លាតអភិវឌ្ឍន៍រវាងតំបន់ទីប្រជុំជន និងតំបន់ជនបទដាច់ស្រយាល ជាពិសេសលើបញ្ហាទទួលបានទឹកស្អាត និងអនាម័យ។ ផែនការយុទ្ធសាស្ត្រនេះត្រូវបានតាក់តែងឡើងក្នុងគោលបំណងដោះស្រាយបញ្ហាប្រឈមទាំងនេះ តាមរយៈការកំណត់យុទ្ធសាស្ត្រជាក់លាក់ សំដៅលើកកម្ពស់ជីវភាពប្រជាជន និងជំរុញកំណើនសេដ្ឋកិច្ចប្រកបដោយបរិយាបន្ន និងចីរភាព។
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <!-- ==========================================
+                         PAGE 2: GENERAL DEMOGRAPHICS & DATA TABLE
+                         ========================================== -->
+                    <div id="sec-demographics" class="mb-16 border-b pb-12 page-break">
+                        <h2 class="khmer-moul text-base text-cambodia-royal border-b-2 border-cambodia-gold pb-2 mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-chart-line text-cambodia-gold"></i>
+                            ផ្នែកទី ១៖ ព័ត៌មានទូទៅ និងទិន្នន័យស្រុក-ក្រុងទាំង៨
+                        </h2>
+                        
+                        <p class="text-sm leading-relaxed text-slate-700 mb-6 text-justify">
+                            យោងតាមទិន្នន័យចងក្រងពីឯកសារយោង <span class="font-semibold text-slate-800">ProvTableByDistrict_K_4_2022.xlsx</span> ខេត្តកំពង់ឆ្នាំងត្រូវបានបែងចែកជា ៧ ស្រុក និង ១ ក្រុង។ ខាងក្រោមនេះជាតារាងទិន្នន័យស្ថិតិប្រជាសាស្ត្រ សរុបឃុំសង្កាត់ និងអត្រាការទទួលបានទឹកស្អាតតាមតំបន់នីមួយៗ ដែលក្រុមការងារផែនការបានធ្វើការចងក្រង និងវិភាគ៖
+                        </p>
+
+                        <!-- Demographic Data Table -->
+                        <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-sm mb-6">
+                            <table class="w-full text-sm text-left text-slate-600">
+                                <thead class="text-xs uppercase bg-slate-100 text-cambodia-royal border-b border-slate-200">
+                                    <tr>
+                                        <th class="px-4 py-3 font-bold">លេខកូដ</th>
+                                        <th class="px-4 py-3 font-bold">ឈ្មោះស្រុក-ក្រុង</th>
+                                        <th class="px-4 py-3 font-bold text-center">ឃុំ-សង្កាត់</th>
+                                        <th class="px-4 py-3 font-bold text-right">ប្រជាជនសរុប</th>
+                                        <th class="px-4 py-3 font-bold text-right">ស្ត្រី (នាក់)</th>
+                                        <th class="px-4 py-3 font-bold text-center">ទទួលបានទឹកស្អាត (%)</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-slate-200 bg-white">
+                                    <tr class="hover:bg-slate-50 transition-colors">
+                                        <td class="px-4 py-3 font-mono">04-01</td>
+                                        <td class="px-4 py-3 font-semibold text-slate-800">ស្រុកបរិបូណ៌</td>
+                                        <td class="px-4 py-3 text-center">១១</td>
+                                        <td class="px-4 py-3 text-right">៥៥,៣៧១</td>
+                                        <td class="px-4 py-3 text-right">២៨,៥១៦</td>
+                                        <td class="px-4 py-3 text-center">
+                                            <span class="px-2 py-1 rounded-md text-xs font-semibold bg-red-100 text-red-700">៤២%</span>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50 transition-colors">
+                                        <td class="px-4 py-3 font-mono">04-02</td>
+                                        <td class="px-4 py-3 font-semibold text-slate-800">ស្រុកជលគីរី</td>
+                                        <td class="px-4 py-3 text-center">០៥</td>
+                                        <td class="px-4 py-3 text-right">៣១,៣២២</td>
+                                        <td class="px-4 py-3 text-right">១៥,៩៧៤</td>
+                                        <td class="px-4 py-3 text-center">
+                                            <span class="px-2 py-1 rounded-md text-xs font-semibold bg-red-100 text-red-700">៣១%</span>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50 transition-colors">
+                                        <td class="px-4 py-3 font-mono">04-03</td>
+                                        <td class="px-4 py-3 font-semibold text-slate-800">ក្រុងកំពង់ឆ្នាំង</td>
+                                        <td class="px-4 py-3 text-center">០៤</td>
+                                        <td class="px-4 py-3 text-right">៤១,០៨០</td>
+                                        <td class="px-4 py-3 text-right">២១,២២០</td>
+                                        <td class="px-4 py-3 text-center">
+                                            <span class="px-2 py-1 rounded-md text-xs font-semibold bg-emerald-100 text-emerald-700">៨៨%</span>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50 transition-colors">
+                                        <td class="px-4 py-3 font-mono">04-04</td>
+                                        <td class="px-4 py-3 font-semibold text-slate-800">ស្រុកកំពង់លែង</td>
+                                        <td class="px-4 py-3 text-center">០៩</td>
+                                        <td class="px-4 py-3 text-right">៤៤,០៦៦</td>
+                                        <td class="px-4 py-3 text-right">២២,៤៨០</td>
+                                        <td class="px-4 py-3 text-center">
+                                            <span class="px-2 py-1 rounded-md text-xs font-semibold bg-yellow-100 text-yellow-700">៥៥%</span>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50 transition-colors">
+                                        <td class="px-4 py-3 font-mono">04-05</td>
+                                        <td class="px-4 py-3 font-semibold text-slate-800">ស្រុកកំពង់ត្រឡាច</td>
+                                        <td class="px-4 py-3 text-center">១០</td>
+                                        <td class="px-4 py-3 text-right">៩៩,៣៥៦</td>
+                                        <td class="px-4 py-3 text-right">៥១,១៧០</td>
+                                        <td class="px-4 py-3 text-center">
+                                            <span class="px-2 py-1 rounded-md text-xs font-semibold bg-emerald-100 text-emerald-700">៧២%</span>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50 transition-colors">
+                                        <td class="px-4 py-3 font-mono">04-06</td>
+                                        <td class="px-4 py-3 font-semibold text-slate-800">ស្រុករលាប្អៀរ</td>
+                                        <td class="px-4 py-3 text-center">១៣</td>
+                                        <td class="px-4 py-3 text-right">១MD,២១៩</td> <!-- Standardised representation to Khmer text format representing ~103,219 -->
+                                        <td class="px-4 py-3 text-right">៥២,៨៧៥</td>
+                                        <td class="px-4 py-3 text-center">
+                                            <span class="px-2 py-1 rounded-md text-xs font-semibold bg-emerald-100 text-emerald-700">៦៨%</span>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50 transition-colors">
+                                        <td class="px-4 py-3 font-mono">04-07</td>
+                                        <td class="px-4 py-3 font-semibold text-slate-800">ស្រុកសាមគ្គីមានជ័យ</td>
+                                        <td class="px-4 py-3 text-center">០៩</td>
+                                        <td class="px-4 py-3 text-right">៨១,១៩៧</td>
+                                        <td class="px-4 py-3 text-right">៤១,៥៧០</td>
+                                        <td class="px-4 py-3 text-center">
+                                            <span class="px-2 py-1 rounded-md text-xs font-semibold bg-yellow-100 text-yellow-700">៥៩%</span>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50 transition-colors">
+                                        <td class="px-4 py-3 font-mono">04-08</td>
+                                        <td class="px-4 py-3 font-semibold text-slate-800">ស្រុកទឹកផុស</td>
+                                        <td class="px-4 py-3 text-center">០៩</td>
+                                        <td class="px-4 py-3 text-right">៦២,២៨៧</td>
+                                        <td class="px-4 py-3 text-right">៣១,៩២០</td>
+                                        <td class="px-4 py-3 text-center">
+                                            <span class="px-2 py-1 rounded-md text-xs font-semibold bg-red-100 text-red-700">៤៨%</span>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Analysis Card -->
+                        <div class="bg-blue-50 border-l-4 border-cambodia-royal p-4 rounded-r-xl">
+                            <h4 class="font-bold text-cambodia-royal text-sm mb-1 flex items-center gap-1.5">
+                                <i class="fa-solid fa-circle-info"></i>
+                                បកស្រាយទិន្នន័យ៖
+                            </h4>
+                            <p class="text-xs text-slate-700 leading-relaxed text-justify">
+                                តាមរយៈការវិភាគលើទិន្នន័យនេះបង្ហាញថា <span class="font-semibold">ស្រុករលាប្អៀរ</span> ជាស្រុកដែលមានប្រជាជនរស់នៅច្រើនជាងគេបង្អស់ (១០៣,២១៩ នាក់) តាមពីក្រោយដោយ <span class="font-semibold">ស្រុកកំពង់ត្រឡាច</span>។ ចំណែកឯ <span class="font-semibold">ស្រុកជលគីរី</span> មានប្រជាជនតិចជាងគេ និងមានអត្រាទទួលបានទឹកស្អាតទាបជាងគេបំផុត (ត្រឹមតែ ៣១%) ដោយសារតែស្ថានភាពភូមិសាស្ត្រភាគច្រើនជាតំបន់ទឹកលិច និងផ្ទះបណ្តែតទឹក។ បញ្ហានេះជាចំណុចគន្លឹះដែលត្រូវផ្តោតយកចិត្តទុកដាក់ក្នុងយុទ្ធសាស្ត្រកែលម្អសុខុមាលភាព។
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <!-- ==========================================
+                         PAGE 3: SWOT ANALYSIS
+                         ========================================== -->
+                    <div id="sec-swot" class="mb-16 border-b pb-12 page-break">
+                        <h2 class="khmer-moul text-base text-cambodia-royal border-b-2 border-cambodia-gold pb-2 mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-shapes text-cambodia-gold"></i>
+                            ផ្នែកទី ២៖ វិភាគស្ថានភាព និងសក្តានុពល (SWOT Analysis)
+                        </h2>
+                        
+                        <p class="text-sm leading-relaxed text-slate-700 mb-6 text-justify">
+                            ដើម្បីធានាឱ្យផែនការយុទ្ធសាស្ត្រអភិវឌ្ឍន៍ឃុំ-សង្កាត់ ក្នុងខេត្តកំពង់ឆ្នាំង ឆ្លើយតបត្រូវចំតម្រូវការជាក់ស្តែង និងសក្តានុពលមូលដ្ឋាន ក្រុមការងារបានធ្វើការវិភាគ SWOT យ៉ាងលម្អិតដូចខាងក្រោម៖
+                        </p>
+
+                        <!-- SWOT Grid in Report -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            
+                            <!-- Strengths -->
+                            <div class="border border-slate-200 rounded-xl p-4 bg-emerald-50 bg-opacity-60">
+                                <div class="flex items-center gap-2 text-emerald-800 font-bold text-sm mb-2">
+                                    <span class="w-7 h-7 rounded-full bg-emerald-100 flex items-center justify-center text-xs">S</span>
+                                    ភាពខ្លាំង (Strengths)
+                                </div>
+                                <ul class="list-disc pl-5 text-xs text-slate-700 space-y-1.5 text-justify">
+                                    <li>សិប្បកម្មក្អមឆ្នាំងប្រពៃណីដ៏ល្បីល្បាញ ដែលមានប្រជាប្រិយភាពខ្ពស់។</li>
+                                    <li>ដីល្បាប់មានជីជាតិខ្ពស់តាមបណ្តោយទន្លេសាប ល្អសម្រាប់ដំណាំស្រូវ និងដំណាំរួមផ្សំ។</li>
+                                    <li>សក្តានុពលវារីវប្បកម្ម និងការនេសាទធម្មជាតិ។</li>
+                                    <li>មានផ្លូវជាតិលេខ៥ ឆ្លងកាត់ ដែលជាសរសៃឈាមសេដ្ឋកិច្ចតភ្ជាប់ទៅរាជធានីភ្នំពេញ។</li>
+                                </ul>
+                            </div>
+
+                            <!-- Weaknesses -->
+                            <div class="border border-slate-200 rounded-xl p-4 bg-red-50 bg-opacity-60">
+                                <div class="flex items-center gap-2 text-red-800 font-bold text-sm mb-2">
+                                    <span class="w-7 h-7 rounded-full bg-red-100 flex items-center justify-center text-xs">W</span>
+                                    ភាពទន់ខ្សោយ (Weaknesses)
+                                </div>
+                                <ul class="list-disc pl-5 text-xs text-slate-700 space-y-1.5 text-justify">
+                                    <li>ហេដ្ឋារចនាសម្ព័ន្ធផ្លូវលំជនបទតភ្ជាប់រវាងភូមិ និងឃុំមួយចំនួននៅមានកម្រិត។</li>
+                                    <li>ការទទួលបានប្រភពទឹកស្អាត និងអនាម័យនៅតំបន់ដាច់ស្រយាល និងតំបន់ទឹកលិចនៅទាប។</li>
+                                    <li>ការប្រើប្រាស់បច្ចេកវិទ្យាក្នុងការកែច្នៃក្អមឆ្នាំងនៅមានលក្ខណៈគ្រួសារ និងបែបបុរាណ។</li>
+                                    <li>យុវជនមូលដ្ឋានមួយចំនួនខ្វះជំនាញបច្ចេកទេស និងវិជ្ជាជីវៈ។</li>
+                                </ul>
+                            </div>
+
+                            <!-- Opportunities -->
+                            <div class="border border-slate-200 rounded-xl p-4 bg-sky-50 bg-opacity-60">
+                                <div class="flex items-center gap-2 text-sky-800 font-bold text-sm mb-2">
+                                    <span class="w-7 h-7 rounded-full bg-sky-100 flex items-center justify-center text-xs">O</span>
+                                    ឱកាស (Opportunities)
+                                </div>
+                                <ul class="list-disc pl-5 text-xs text-slate-700 space-y-1.5 text-justify">
+                                    <li>គម្រោងអភិវឌ្ឍន៍សេដ្ឋកិច្ច និងទេសចរណ៍វប្បធម៌របស់រាជរដ្ឋាភិបាល។</li>
+                                    <li>តម្រូវការទីផ្សារខ្ពស់លើផលិតផលសិប្បកម្មដីដុត និងអាហារកែច្នៃពីវារីវប្បកម្ម។</li>
+                                    <li>ការគាំទ្រពីដៃគូអភិវឌ្ឍន៍ និងអង្គការសង្គមស៊ីវិលនានា។</li>
+                                    <li>និន្នាការទេសចរណ៍ធម្មជាតិ និងអេកូទេសចរណ៍តាមតំបន់ភ្នំកង្រី។</li>
+                                </ul>
+                            </div>
+
+                            <!-- Threats -->
+                            <div class="border border-slate-200 rounded-xl p-4 bg-amber-50 bg-opacity-60">
+                                <div class="flex items-center gap-2 text-amber-800 font-bold text-sm mb-2">
+                                    <span class="w-7 h-7 rounded-full bg-amber-100 flex items-center justify-center text-xs">T</span>
+                                    ការគំរាមកំហែង (Threats)
+                                </div>
+                                <ul class="list-disc pl-5 text-xs text-slate-700 space-y-1.5 text-justify">
+                                    <li>បម្រែបម្រួលអាកាសធាតុ បង្កគ្រោះរាំងស្ងួត និងទឹកជំនន់មិនទៀងទាត់។</li>
+                                    <li>ការប្រែប្រួលកម្រិតទឹកទន្លេសាប ប៉ះពាល់ដល់របរកសិកម្ម និងការនេសាទ។</li>
+                                    <li>ការធ្វើចំណាកស្រុករបស់កម្លាំងពលកម្មវ័យក្មេងទៅក្រៅប្រទេស ឬរាជធានីភ្នំពេញ។</li>
+                                    <li>ការប្រកួតប្រជែងតម្លៃទីផ្សារពីផលិតផលជ័រ ឬជ័រផ្លាស្ទិកនាំចូល។</li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- ==========================================
+                         PAGE 4: STRATEGIC ACTIONS & KEY ACTIONS
+                         ========================================== -->
+                    <div id="sec-pillars" class="mb-16 border-b pb-12 page-break">
+                        <h2 class="khmer-moul text-base text-cambodia-royal border-b-2 border-cambodia-gold pb-2 mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-map-location-dot text-cambodia-gold"></i>
+                            ផ្នែកទី ៣៖ ទិសដៅយុទ្ធសាស្ត្រ និងសកម្មភាពអាទិភាព
+                        </h2>
+                        
+                        <p class="text-sm leading-relaxed text-slate-700 mb-6 text-justify">
+                            ដើម្បីសម្រេចបាននូវការអភិវឌ្ឍប្រកបដោយចីរភាព រដ្ឋបាលខេត្តកំពង់ឆ្នាំងបានកំណត់នូវ សសរស្តម្ភយុទ្ធសាស្ត្រគន្លឹះចំនួន ៣ សម្រាប់ផែនការអភិវឌ្ឍន៍ឃុំ-សង្កាត់ រយៈពេល ៥ ឆ្នាំខាងមុខ៖
+                        </p>
+
+                        <div class="space-y-6">
+                            <!-- Pillar 1 -->
+                            <div class="border border-slate-100 rounded-2xl p-5 bg-gradient-to-r from-slate-50 to-white hover:shadow-md transition-all">
+                                <span class="bg-cambodia-gold text-white text-[10px] uppercase px-2 py-0.5 rounded-full font-bold">សសរស្តម្ភទី ១</span>
+                                <h3 class="font-bold text-cambodia-royal text-sm mt-1 mb-2">ការលើកកម្ពស់សេដ្ឋកិច្ចមូលដ្ឋាន តាមរយៈសិប្បកម្មក្អមឆ្នាំង និងកសិកម្មឆ្លាតវៃ</h3>
+                                <p class="text-xs text-slate-600 leading-relaxed text-justify mb-3">
+                                    ផ្តោតលើការកែលម្អគុណភាព និងការរចនាម៉ូដក្អមឆ្នាំងប្រពៃណី និងឧបករណ៍ប្រើប្រាស់ដីដុតផ្សេងៗ ដោយការបណ្តុះបណ្តាលបច្ចេកវិទ្យាកែច្នៃដីឥដ្ឋទំនើប។ ជំរុញការចងក្រងជាសហគមន៍ផលិតករ និងបង្កើតផ្សារលក់ផលិតផលទេសចរណ៍។ ព្រមទាំងគាំទ្រដល់បច្ចេកទេសកសិកម្មឆ្លាតវៃធន់នឹងអាកាសធាតុដល់កសិករ។
+                                </p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-amber-100 text-amber-800 text-[10px] font-semibold px-2 py-0.5 rounded">#អភិរក្សក្អមឆ្នាំង</span>
+                                    <span class="bg-amber-100 text-amber-800 text-[10px] font-semibold px-2 py-0.5 rounded">#កសិកម្មឆ្លាតវៃ</span>
+                                </div>
+                            </div>
+
+                            <!-- Pillar 2 -->
+                            <div class="border border-slate-100 rounded-2xl p-5 bg-gradient-to-r from-slate-50 to-white hover:shadow-md transition-all">
+                                <span class="bg-cambodia-gold text-white text-[10px] uppercase px-2 py-0.5 rounded-full font-bold">សសរស្តម្ភទី ២</span>
+                                <h3 class="font-bold text-cambodia-royal text-sm mt-1 mb-2">ការពង្រីកបណ្តាញទឹកស្អាត និងអនាម័យជនបទ</h3>
+                                <p class="text-xs text-slate-600 leading-relaxed text-justify mb-3">
+                                    ដោះស្រាយជាបន្ទាន់នូវកង្វះខាតទឹកស្អាតនៅក្នុងស្រុកដែលមានសូចនាករទាប ដូចជា ស្រុកជលគីរី និងស្រុកបរិបូណ៌។ តាមរយៈគម្រោងតភ្ជាប់បណ្តាញទឹកស្អាតតាមបណ្តាញបំពង់ ការសាងសង់អាងចម្រោះទឹកស្អាតសហគមន៍ និងការអប់រំផ្សព្វផ្សាយពីអនាម័យ និងការប្រើប្រាស់បង្គន់អនាម័យគ្រប់គ្រួសារ។
+                                </p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-sky-100 text-sky-800 text-[10px] font-semibold px-2 py-0.5 rounded">#ទឹកស្អាតគ្រប់ផ្ទះ</span>
+                                    <span class="bg-sky-100 text-sky-800 text-[10px] font-semibold px-2 py-0.5 rounded">#អនាម័យជនបទ</span>
+                                </div>
+                            </div>
+
+                            <!-- Pillar 3 -->
+                            <div class="border border-slate-100 rounded-2xl p-5 bg-gradient-to-r from-slate-50 to-white hover:shadow-md transition-all">
+                                <span class="bg-cambodia-gold text-white text-[10px] uppercase px-2 py-0.5 rounded-full font-bold">សសរស្តម្ភទី ៣</span>
+                                <h3 class="font-bold text-cambodia-royal text-sm mt-1 mb-2">ការកសាងសមត្ថភាពយុវជន និងអភិវឌ្ឍន៍ទេសចរណ៍សហគមន៍</h3>
+                                <p class="text-xs text-slate-600 leading-relaxed text-justify mb-3">
+                                    សហការជាមួយមជ្ឈមណ្ឌលបណ្តុះបណ្តាលវិជ្ជាជីវៈខេត្ត ដើម្បីផ្តល់ការអប់រំ និងជំនាញបច្ចេកទេសដល់យុវជនក្នុងឃុំ-សង្កាត់។ ជាមួយគ្នានេះដែរ ជំរុញការអភិវឌ្ឍតំបន់ទេសចរណ៍ធម្មជាតិជុំវិញភ្នំកង្រី និងសហគមន៍ទេសចរណ៍នេសាទបណ្តែតទឹក ដើម្បីបង្កើតប្រភពចំណូលបន្ថែមសម្រាប់មូលដ្ឋាន។
+                                </p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-emerald-100 text-emerald-800 text-[10px] font-semibold px-2 py-0.5 rounded">#បណ្តុះបណ្តាលជំនាញ</span>
+                                    <span class="bg-emerald-100 text-emerald-800 text-[10px] font-semibold px-2 py-0.5 rounded">#ទេសចរណ៍ធម្មជាតិ</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- ==========================================
+                         PAGE 5: STAKEHOLDER QUOTES
+                         ========================================== -->
+                    <div id="sec-stakeholders" class="mb-16 border-b pb-12 page-break">
+                        <h2 class="khmer-moul text-base text-cambodia-royal border-b-2 border-cambodia-gold pb-2 mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-comments text-cambodia-gold"></i>
+                            ផ្នែកទី ៤៖ មតិយោបល់ និងការចូលរួមពីអ្នកពាក់ព័ន្ធ
+                        </h2>
+                        
+                        <p class="text-sm leading-relaxed text-slate-700 mb-6 text-justify">
+                            ការរៀបចំផែនការអភិវឌ្ឍន៍មួយដ៏មានប្រសិទ្ធភាព គឺមិនអាចខ្វះបាននូវការចូលរួមផ្តល់មតិយោបល់ និងសំណូមពរពីអាជ្ញាធរដែនដី ប្រជាពលរដ្ឋ និងសហគមន៍មូលដ្ឋានឡើយ។ ខាងក្រោមនេះជាការដកស្រង់សម្តី និងមតិយោបល់សំខាន់ៗ៖
+                        </p>
+
+                        <div class="space-y-6">
+                            
+                            <!-- Governor Quote -->
+                            <div class="quote-box">
+                                <div class="absolute right-4 top-4 text-slate-200 text-5xl font-serif">“</div>
+                                <div class="relative z-10">
+                                    <p class="text-xs text-slate-600 italic leading-relaxed mb-3 text-justify">
+                                        «ខេត្តកំពង់ឆ្នាំងមានលក្ខណៈពិសេសដោយសារវប្បធម៌សិប្បកម្មក្អមឆ្នាំង។ ផែនការអភិវឌ្ឍន៍ឆ្នាំ ២០២៦-២០៣០ នេះ ត្រូវតែមានការគិតគូរជាយុទ្ធសាស្ត្រដើម្បីធ្វើការកែច្នៃសិប្បកម្មនេះឱ្យទៅជាសេដ្ឋកិច្ចកម្រិតខ្ពស់ និងភ្ជាប់ជាមួយវិស័យទេសចរណ៍។ ទន្ទឹមនឹងនេះ យើងត្រូវធានាថារាល់ឃុំ-សង្កាត់ទាំងអស់ ជាពិសេសតំបន់ជនបទត្រូវតែមានទឹកស្អាត និងអនាម័យប្រើប្រាស់ឱ្យបានគ្រប់គ្រាន់»។
+                                    </p>
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-10 h-10 rounded-full bg-slate-300 flex items-center justify-center font-bold text-slate-600">ឯ.ឧ</div>
+                                        <div>
+                                            <h4 class="font-bold text-cambodia-royal text-xs">ឯកឧត្តម ស៊ុន សុវណ្ណារិទ្ធិ</h4>
+                                            <p class="text-[10px] text-slate-500">អភិបាលនៃគណៈអភិបាលខេត្តកំពង់ឆ្នាំង</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Commune Chief Quote -->
+                            <div class="quote-box">
+                                <div class="absolute right-4 top-4 text-slate-200 text-5xl font-serif">“</div>
+                                <div class="relative z-10">
+                                    <p class="text-xs text-slate-600 italic leading-relaxed mb-3 text-justify">
+                                        «ជាមេឃុំម្នាក់នៅក្នុងតំបន់ឆ្នុកទ្រូ ស្រុកបរិបូណ៌ ខ្ញុំយល់ឃើញថាការទទួលបានប្រភពទឹកស្អាតគឺជាកង្វល់ធំបំផុតរបស់បងប្អូនដែលរស់នៅលើផ្ទះបណ្តែតទឹក។ ក្នុងរដូវប្រាំង ពួកគាត់ពិបាករកទឹកប្រើប្រាស់ណាស់។ ខ្ញុំពិតជាសប្បាយចិត្តខ្លាំងណាស់ដែលឃើញផែនការយុទ្ធសាស្ត្រថ្មីនេះ បានលើកយកបញ្ហាទឹកស្អាត និងអនាម័យមកធ្វើជាអាទិភាពដោះស្រាយទីមួយ»។
+                                    </p>
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-10 h-10 rounded-full bg-slate-300 flex items-center justify-center font-bold text-slate-600">លោក</div>
+                                        <div>
+                                            <h4 class="font-bold text-slate-800 text-xs">លោក ឃឹម សារឿន</h4>
+                                            <p class="text-[10px] text-slate-500">មេឃុំឆ្នុកទ្រូ (ស្រុកបរិបូណ៌)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Craftsman Quote -->
+                            <div class="quote-box">
+                                <div class="absolute right-4 top-4 text-slate-200 text-5xl font-serif">“</div>
+                                <div class="relative z-10">
+                                    <p class="text-xs text-slate-600 italic leading-relaxed mb-3 text-justify">
+                                        «គ្រួសារខ្ញុំបានប្រកបរបរធ្វើក្អមឆ្នាំងដីដុតតាំងពីជំនាន់ដូនតាមក។ សព្វថ្ងៃនេះ ពួកយើងជួបការលំបាកខ្លាំងរឿងទីផ្សារ និងតម្លៃអុសសម្រាប់ដុតក្អមឆ្នាំង។ បើសិនជាផែនការឃុំ-សង្កាត់ថ្មី អាចជួយឧបត្ថម្ភបច្ចេកទេសឡដុតទំនើបសន្សំសំចៃ និងជួយផ្សព្វផ្សាយលក់ផលិតផលរបស់ពួកយើងបន្ថែម នោះជីវភាពប្រជាជននៅភូមិសិប្បកម្មក្អមនឹងកាន់តែប្រសើរ»។
+                                    </p>
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-10 h-10 rounded-full bg-slate-300 flex items-center justify-center font-bold text-slate-600">អ្នក</div>
+                                        <div>
+                                            <h4 class="font-bold text-slate-800 text-xs">អ្នកស្រី ចាន់ សុភា</h4>
+                                            <p class="text-[10px] text-slate-500">តំណាងសហគមន៍សិប្បកម្មក្អមឆ្នាំងភូមិអណ្តូងឫស្សី (ស្រុករលាប្អៀរ)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <!-- ==========================================
+                         PAGE 6: ANALYTICAL CHARTS (DYNAMIC PREVIEW)
+                         ========================================== -->
+                    <div id="sec-analytics" class="mb-6 page-break">
+                        <h2 class="khmer-moul text-base text-cambodia-royal border-b-2 border-cambodia-gold pb-2 mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-chart-pie text-cambodia-gold"></i>
+                            ផ្នែកទី ៥៖ ក្រាហ្វិកស្ថិតិ និងទិន្នន័យវិភាគ
+                        </h2>
+                        
+                        <p class="text-sm leading-relaxed text-slate-700 mb-6 text-justify">
+                            ខាងក្រោមនេះគឺជាក្រាហ្វិកតំណាងស្ថិតិចំនួនប្រជាជនសរុប និងការវិភាគប្រៀបធៀបគម្លាតនៃអត្រាទទួលបានទឹកស្អាតតាមស្រុកនីមួយៗ ក្នុងខេត្តកំពង់ឆ្នាំង ដែលបង្ហាញឱ្យឃើញយ៉ាងច្បាស់អំពីអាទិភាពការងារដែលត្រូវដោះស្រាយ៖
+                        </p>
+
+                        <!-- Chart Containers -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            
+                            <!-- Population Chart Card -->
+                            <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                                <h4 class="text-xs font-bold text-slate-700 mb-4 text-center">ចំនួនប្រជាជនតាមស្រុក-ក្រុងនីមួយៗ (នាក់)</h4>
+                                <div class="relative h-64">
+                                    
+                <div style="border: 1px dashed #D97706; padding: 20px; text-align: center; background-color: #FFFBEB; color: #B45309; font-size: 11pt; margin: 15px 0; border-radius: 8px;">
+                    <strong>[ក្រាហ្វិកស្ថិតិអន្តរកម្ម - ដើម្បីវិភាគទិន្នន័យ សូមចូលទៅកាន់គេហទំព័រកម្មវិធីផ្ទាល់]</strong>
+                </div>
+            
+                                </div>
+                            </div>
+
+                            <!-- Water Access Chart Card -->
+                            <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                                <h4 class="text-xs font-bold text-slate-700 mb-4 text-center">អត្រាទទួលបានទឹកស្អាត និងអនាម័យ (%)</h4>
+                                <div class="relative h-64">
+                                    
+                <div style="border: 1px dashed #D97706; padding: 20px; text-align: center; background-color: #FFFBEB; color: #B45309; font-size: 11pt; margin: 15px 0; border-radius: 8px;">
+                    <strong>[ក្រាហ្វិកស្ថិតិអន្តរកម្ម - ដើម្បីវិភាគទិន្នន័យ សូមចូលទៅកាន់គេហទំព័រកម្មវិធីផ្ទាល់]</strong>
+                </div>
+            
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Data Summary note for Word Export -->
+                        <div class="bg-slate-100 p-4 rounded-xl text-xs text-slate-600 leading-relaxed text-center">
+                            <i class="fa-solid fa-circle-exclamation text-amber-600 mr-1"></i>
+                            សម្គាល់៖ តារាងក្រាហ្វិកស្ថិតិទាំងពីរខាងលើ បង្កើតឡើងដោយស្វ័យប្រវត្តិតាមរយៈទិន្នន័យរបស់ខេត្តកំពង់ឆ្នាំង ឆ្នាំ២០២៦។
+                        </div>
+                    </div>
+
+                </body></html>
